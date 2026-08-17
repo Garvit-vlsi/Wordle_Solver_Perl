@@ -23,14 +23,13 @@ The program helps solve a Wordle puzzle by taking the feedback from each guess a
 * Supports up to **6 attempts**
 
 ## Project Structure
-
-
+```text
 Wordle-Solver/
 │
 ├── hi2.pl
 ├── wordlist.txt
 └── README.md
-
+```
 
 ### `hi2.pl`
 The main Perl program containing the Wordle-solving logic.
@@ -89,4 +88,7 @@ The solver uses:
 * Language: Perl
 * Interface: Command Line
 * Algorithm: Word filtering + letter-frequency scoring
+
+
+
 
